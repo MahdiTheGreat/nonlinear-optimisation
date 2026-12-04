@@ -29,14 +29,19 @@ nonlinear-optimisation/
 ├── .gitignore
 ├── README.md
 ├── docs/
-│   └── assets/                                  # Optimization trajectory & KKT contour plots
-│       ├── rosenbrock_steepest_descent.png
-│       ├── rosenbrock_modified_newton.png
-│       ├── rosenbrock_unit_newton.png
-│       ├── cubic_levenberg_marquardt.png
-│       ├── interior_point_central_path.png
-│       ├── exterior_penalty_nonlinear.png
-│       └── kkt_gradient_cone.png
+│   ├── assets/                                  # Optimization trajectory & KKT contour plots
+│   │   ├── rosenbrock_steepest_descent.png
+│   │   ├── rosenbrock_modified_newton.png
+│   │   ├── rosenbrock_unit_newton.png
+│   │   ├── cubic_levenberg_marquardt.png
+│   │   ├── interior_point_central_path.png
+│   │   ├── exterior_penalty_nonlinear.png
+│   │   └── kkt_gradient_cone.png
+│   └── reports/                                 # Technical analysis reports (PDF & DOCX)
+│       ├── Unconstrained_Optimization_Report.pdf
+│       ├── Unconstrained_Optimization_Report.docx
+│       ├── Constrained_Optimization_Report.pdf
+│       └── Constrained_Optimization_Report.docx
 └── projects/
     ├── unconstrained_optimization/              # Interactive 3D & contour unconstrained solvers
     │   ├── ilpmeny.m                            # Menu-driven MATLAB GUI launcher
@@ -54,7 +59,7 @@ nonlinear-optimisation/
 
 ## 1. Unconstrained Optimization Suite
 
-Location: [`projects/unconstrained_optimization/`](projects/unconstrained_optimization/) | Entry Point: [`ilpmeny.m`](projects/unconstrained_optimization/ilpmeny.m)
+Location: [`projects/unconstrained_optimization/`](projects/unconstrained_optimization/) | Entry Point: [`ilpmeny.m`](projects/unconstrained_optimization/ilpmeny.m) | Technical Report: [`Unconstrained_Optimization_Report.pdf`](docs/reports/Unconstrained_Optimization_Report.pdf) ([`.docx`](docs/reports/Unconstrained_Optimization_Report.docx))
 
 Provides interactive 3-D mesh and 2-D level-curve trajectory plotting to compare convergence speed, step-length stability, and Hessian conditioning across four numerical methods:
 
@@ -101,7 +106,7 @@ $$f(x_1, x_2) = x_1^3 + 2x_2^3 - 27x_1 - 6x_2$$
 
 ## 2. Constrained Optimization & KKT Analysis Suite
 
-Location: [`projects/constrained_optimization/`](projects/constrained_optimization/)
+Location: [`projects/constrained_optimization/`](projects/constrained_optimization/) | Technical Report: [`Constrained_Optimization_Report.pdf`](docs/reports/Constrained_Optimization_Report.pdf) ([`.docx`](docs/reports/Constrained_Optimization_Report.docx))
 
 Investigates inequality-constrained problems of the form:
 $$\min_{x \in \mathbb{R}^n} f(x) \quad \text{subject to} \quad g_i(x) \le 0,\quad i = 1, \dots, m$$
